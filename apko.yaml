@@ -34,4 +34,4 @@ archs:
 annotations:
   org.opencontainers.image.title: catalyst-tx-verifier
   org.opencontainers.image.description: Counting tool of the Catalyst Pilot
-  org.opencontainers.image.source: https://github.com/cardano-foundation/catalyst-tx-verifier-private
+  org.opencontainers.image.source: https://github.com/cardano-foundation/catalyst-tx-verifier
