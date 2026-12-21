@@ -2,21 +2,8 @@
 
 ## 2.2.1
 
-First public release. Private 2.2.0 stays private.
+The counting tool steps into the open.
 
-### Features
+It can be built as an image, and that image remembers the commit it came from. Extract can stop at a chosen block, so an earlier facts file can be rebuilt. When extract speaks JSON, the stream stays clean. A leaderboard goes out only when it names the commit that produced it.
 
-* Build the image with melange and apko.
-* End extract at a given block with `--until`.
-* Record the build commit when the tool runs without git.
-* Record the image commit, and refuse to publish a leaderboard that names no commit.
-
-### Bug Fixes
-
-* Ask git before reading the commit stamp.
-* Build the commit stamp at build time, and trust it only outside a checkout.
-* Keep extract's stdout pure NDJSON with `--log-format json`.
-* Never overwrite a published image, and build only tracked files.
-* Search for a repository the way git does, and make a missing commit loud.
-* Take the image build backend from Wolfi, not unpinned from PyPI.
-* Read Yaci `cbor_metadata`, add `--http-timeout`, and flag digests over re-encoded metadata.
+Yaci can be given more time to answer, and the tool reads the metadata Yaci actually returns. If a source rewrites those bytes, a failed digest is marked unverifiable rather than wrong. A published image is never overwritten, and the image is built only from tracked files.
