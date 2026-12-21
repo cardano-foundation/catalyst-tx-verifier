@@ -1,0 +1,90 @@
+# Builds the image with the same mise tasks as a local build and pushes it to GHCR under one
+# version tag. Called by release.yml when a release PR merges; run it by hand to retry a release
+# whose publish failed, from the release tag (pick the tag as the ref) with its version.
+name: Publish
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: Version to publish the image under, without a leading `v` (e.g. `2.2.1`).
+        required: true
+        type: string
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish the image under, without a leading `v` (e.g. `2.2.1`).
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Validate the version tag
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          # The tag becomes the image's identity, and Kargo picks up semver tags only.
+          if ! printf '%s' "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?(\+[0-9A-Za-z.-]+)?$'; then
+            echo "::error::version '$VERSION' is not bare semver (no leading 'v')" >&2
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup mise
+        uses: jdx/mise-action@e6a8b3978addb5a52f2b4cd9d91eafa7f0ab959d # v4.2.0
+        with:
+          version: 2026.6.14
+          cache: true
+
+      - name: Build and test the image
+        run: |
+          mise run image-local
+          mise run image-test
+
+      - name: Check the image is the release
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          # A published image names a commit anyone can check out, and the version it is tagged with.
+          commit="$(sed -n 's/^commit: "\(.*\)"$/\1/p' .image/vars.yaml)"
+          case "$commit" in *-dirty) echo "::error::built from uncommitted files ($commit)" >&2; exit 1 ;; esac
+          got="$(docker run --rm --entrypoint /usr/bin/python3.12 catalyst-tx-verifier:dev -c 'import catalyst_tx_verifier as t; print(t.__version__)')"
+          [ "$got" = "$VERSION" ] || { echo "::error::the image's tool_version is $got, not $VERSION" >&2; exit 1; }
+
+      - name: Log in to GHCR
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GHCR_USER: ${{ github.actor }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GHCR_USER" --password-stdin
+
+      - name: Push the image to GHCR
+        env:
+          GHCR_OWNER: ${{ github.repository_owner }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          # One immutable tag, no `latest`: the deployment pins versions.
+          target="ghcr.io/${GHCR_OWNER}/catalyst-tx-verifier:${VERSION}"
+          # A tag that went out keeps its digest: a retry after a successful push changes nothing.
+          if docker manifest inspect "$target" >/dev/null 2>&1; then
+            echo "::notice::$target is already on GHCR; not pushed again"
+            echo "- \`catalyst-tx-verifier\` → \`${target}\` was already published; not pushed again" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          docker tag catalyst-tx-verifier:dev "$target"
+          docker push "$target"
+          digest="$(docker inspect --format '{{index .RepoDigests 0}}' "$target" 2>/dev/null || echo unresolved)"
+          echo "- \`catalyst-tx-verifier\` → \`${target}\` (${digest})" >> "$GITHUB_STEP_SUMMARY"

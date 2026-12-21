@@ -1,0 +1,18 @@
+# Python: virtual environment and caches, recreated on every run
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets: database password and Phoenix token. Never commit.
+.env
+
+# Tool output (count --out artifacts/)
+artifacts/
+
+# Build output: wheels, and the melange/apko image build
+dist/
+.image/

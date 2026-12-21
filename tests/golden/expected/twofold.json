@@ -1,0 +1,1307 @@
+{
+ "adoption": {
+  "at_stake_ada": "20000.000000",
+  "fraction": "1.000000",
+  "payment_ada": "20000.000000"
+ },
+ "award_ada": "50000.000000",
+ "bonus": {
+  "decided": true,
+  "eligible": true,
+  "integrity_record_clean": true,
+  "ranking_score": "0.1960"
+ },
+ "combined": {
+  "counted_fees_ada": "522.000000",
+  "counted_twice_ada": "450.000000",
+  "floors_ada": "280.000000",
+  "on_track": true,
+  "targets_ada": "650.000000",
+  "window_counted_fees_ada": "522.000000"
+ },
+ "data_as_of": "2027-04-25T00:00:00Z",
+ "findings": [],
+ "funnel": {
+  "counted_fees_ada": "522.000000",
+  "discount_and_daily_cap_removed_ada": "0.000000",
+  "eligible_fees_ada": "522.000000",
+  "not_eligible_ada": {},
+  "produced_fees_ada": "522.000000",
+  "transactions": 24
+ },
+ "integrations": {
+  "cip113": {
+   "band": "credible",
+   "calibration": "2.0880",
+   "climb": "1.000000",
+   "daily": [
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-25",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-26",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-27",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-29",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 682,
+     "produced_ada": "12.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-30",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-31",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-01",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-03",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 683,
+     "produced_ada": "12.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-04",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-05",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-06",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-08",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 684,
+     "produced_ada": "12.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-09",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-10",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-11",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-13",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 685,
+     "produced_ada": "12.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-14",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-15",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-16",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-18",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 686,
+     "produced_ada": "12.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-19",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-20",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-21",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "12.000000",
+     "daily_cap_ada": "104.400000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-23",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "12.000000",
+     "epoch": 687,
+     "produced_ada": "12.000000"
+    }
+   ],
+   "epochs": [
+    {
+     "counted_ada": "0.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "0.000000",
+     "ends_at": "2027-01-19T21:44:51Z",
+     "epoch": 680,
+     "floor_ada": null,
+     "not_eligible_ada": {},
+     "phase": "entry",
+     "produced_ada": "0.000000",
+     "starts_at": "2027-01-14T21:44:51Z",
+     "status": null,
+     "transactions_counted": 0,
+     "transactions_produced": 0
+    },
+    {
+     "counted_ada": "0.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "0.000000",
+     "ends_at": "2027-01-24T21:44:51Z",
+     "epoch": 681,
+     "floor_ada": null,
+     "not_eligible_ada": {},
+     "phase": "entry",
+     "produced_ada": "0.000000",
+     "starts_at": "2027-01-19T21:44:51Z",
+     "status": null,
+     "transactions_counted": 0,
+     "transactions_produced": 0
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-01-29T21:44:51Z",
+     "epoch": 682,
+     "floor_ada": "20.833333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-01-24T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-02-03T21:44:51Z",
+     "epoch": 683,
+     "floor_ada": "20.833333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-01-29T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-02-08T21:44:51Z",
+     "epoch": 684,
+     "floor_ada": "20.833333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-02-03T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-02-13T21:44:51Z",
+     "epoch": 685,
+     "floor_ada": "41.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-02-08T21:44:51Z",
+     "status": "waived",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-02-18T21:44:51Z",
+     "epoch": 686,
+     "floor_ada": "41.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-02-13T21:44:51Z",
+     "status": "waived",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    },
+    {
+     "counted_ada": "87.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "87.000000",
+     "ends_at": "2027-02-23T21:44:51Z",
+     "epoch": 687,
+     "floor_ada": "41.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "87.000000",
+     "starts_at": "2027-02-18T21:44:51Z",
+     "status": "waived",
+     "transactions_counted": 4,
+     "transactions_produced": 4
+    }
+   ],
+   "floor_ada": "100.000000",
+   "fraction": "1.000000",
+   "measurement_period": {
+    "after_concentration_discount_ada": "522.000000",
+    "complete": true,
+    "counted_fees_ada": "522.000000",
+    "daily_cap_removed_ada": {},
+    "eligible_fees_ada": "522.000000",
+    "external_wallets": 20,
+    "top_wallets": [
+     {
+      "counted_ada": "37.000000",
+      "eligible_ada": "37.000000",
+      "share": "0.0709",
+      "wallet": "s:1427f959a64dee79a13983e768fbbb9419e95fd3ab013842d07d53e8"
+     },
+     {
+      "counted_ada": "37.000000",
+      "eligible_ada": "37.000000",
+      "share": "0.0709",
+      "wallet": "s:59cbd0e424ea59f2d69bc548b2ace49884752187ecbc652c21729806"
+     },
+     {
+      "counted_ada": "37.000000",
+      "eligible_ada": "37.000000",
+      "share": "0.0709",
+      "wallet": "s:919ad79ab3cdf5d9c4d41afc3b1204127f36ee22cbb42c07119d42be"
+     },
+     {
+      "counted_ada": "37.000000",
+      "eligible_ada": "37.000000",
+      "share": "0.0709",
+      "wallet": "s:d4d66a51fb0f4fd161a38c166b93a7e288f6964af89621d29848041b"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:044a5f6e1dfd8e4a881006cb6b505d94783d07c588c943a7c661ab4a"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:1d8bb51a5f358df30479ecccff1244233ea16d1550654b5a55bce61b"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:5ef033f568b14a9691499fe868a2b147cec0fcff3193cdb384b0fe93"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:7504e4d73eb6b85c2c23359e8239557f2d04e46a2f4ef54fe60f0f38"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:7ad08eb6c5b27c00ce4fee080d4bf8de00a6443bd60b5e449e15f3ad"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0479",
+      "wallet": "s:88227591dffaaa70a191a50a38de15ca65e37129865bbfcc55f639a0"
+     }
+    ],
+    "transactions": 24,
+    "wallet_minimum": 10,
+    "wallet_minimum_met": true
+   },
+   "pace": {
+    "epochs_left": 0,
+    "last_full_epoch": 687,
+    "last_full_epoch_ada": "87.000000",
+    "needed_ada_per_epoch": null,
+    "on_track": true
+   },
+   "retention_period": {
+    "after_concentration_discount_ada": "432.000000",
+    "complete": true,
+    "counted_fees_ada": "432.000000",
+    "daily_cap_removed_ada": {},
+    "eligible_fees_ada": "432.000000",
+    "external_wallets": 20,
+    "top_wallets": [
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:5ef033f568b14a9691499fe868a2b147cec0fcff3193cdb384b0fe93"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:7ad08eb6c5b27c00ce4fee080d4bf8de00a6443bd60b5e449e15f3ad"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:b81bb2c5c9790711c4fe78fc9b05984076aba8aff15deda68b7f7ecd"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:f6f82c485a7c970fc1881f05c1db0eb336fbcb420aad7dc7b7f975f1"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:044a5f6e1dfd8e4a881006cb6b505d94783d07c588c943a7c661ab4a"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:1427f959a64dee79a13983e768fbbb9419e95fd3ab013842d07d53e8"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:1d8bb51a5f358df30479ecccff1244233ea16d1550654b5a55bce61b"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:31bc6159f1f9ed53243fdbbf30c4ea7b7130f3eb6769d5f1f8491a11"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:59cbd0e424ea59f2d69bc548b2ace49884752187ecbc652c21729806"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:7504e4d73eb6b85c2c23359e8239557f2d04e46a2f4ef54fe60f0f38"
+     }
+    ],
+    "transactions": 24,
+    "wallet_minimum": 10,
+    "wallet_minimum_met": true
+   },
+   "rhythm": {
+    "allowance": 1,
+    "epochs": [
+     {
+      "counted_ada": "87.000000",
+      "epoch": 682,
+      "floor_ada": "20.833333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "87.000000",
+      "epoch": 683,
+      "floor_ada": "20.833333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "87.000000",
+      "epoch": 684,
+      "floor_ada": "20.833333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "87.000000",
+      "epoch": 685,
+      "floor_ada": "41.666667",
+      "status": "waived"
+     },
+     {
+      "counted_ada": "87.000000",
+      "epoch": 686,
+      "floor_ada": "41.666667",
+      "status": "waived"
+     },
+     {
+      "counted_ada": "87.000000",
+      "epoch": 687,
+      "floor_ada": "41.666667",
+      "status": "waived"
+     }
+    ],
+    "factor": "1.000000",
+    "misses": [],
+    "misses_beyond_allowance": 0
+   },
+   "target_ada": "250.000000",
+   "target_reached": true,
+   "target_reached_epoch": 684
+  },
+  "stablecoins": {
+   "band": "credible",
+   "calibration": "1.1250",
+   "climb": "1.000000",
+   "daily": [
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-25",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-26",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-27",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 682,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-30",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-01-31",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-01",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 683,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-04",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-05",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-06",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 684,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-09",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-10",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-11",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 685,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-14",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-15",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-16",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 686,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-19",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-20",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    },
+    {
+     "counted_ada": "25.000000",
+     "daily_cap_ada": "90.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "date": "2027-02-21",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "25.000000",
+     "epoch": 687,
+     "produced_ada": "25.000000"
+    }
+   ],
+   "epochs": [
+    {
+     "counted_ada": "0.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "0.000000",
+     "ends_at": "2027-01-19T21:44:51Z",
+     "epoch": 680,
+     "floor_ada": null,
+     "not_eligible_ada": {},
+     "phase": "entry",
+     "produced_ada": "0.000000",
+     "starts_at": "2027-01-14T21:44:51Z",
+     "status": null,
+     "transactions_counted": 0,
+     "transactions_produced": 0
+    },
+    {
+     "counted_ada": "0.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "0.000000",
+     "ends_at": "2027-01-24T21:44:51Z",
+     "epoch": 681,
+     "floor_ada": null,
+     "not_eligible_ada": {},
+     "phase": "entry",
+     "produced_ada": "0.000000",
+     "starts_at": "2027-01-19T21:44:51Z",
+     "status": null,
+     "transactions_counted": 0,
+     "transactions_produced": 0
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-01-29T21:44:51Z",
+     "epoch": 682,
+     "floor_ada": "33.333333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-01-24T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-02-03T21:44:51Z",
+     "epoch": 683,
+     "floor_ada": "33.333333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-01-29T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-02-08T21:44:51Z",
+     "epoch": 684,
+     "floor_ada": "33.333333",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-02-03T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-02-13T21:44:51Z",
+     "epoch": 685,
+     "floor_ada": "66.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-02-08T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-02-18T21:44:51Z",
+     "epoch": 686,
+     "floor_ada": "66.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-02-13T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    },
+    {
+     "counted_ada": "75.000000",
+     "daily_cap_removed_ada": "0.000000",
+     "discount_removed_ada": "0.000000",
+     "eligible_ada": "75.000000",
+     "ends_at": "2027-02-23T21:44:51Z",
+     "epoch": 687,
+     "floor_ada": "66.666667",
+     "not_eligible_ada": {},
+     "phase": "window",
+     "produced_ada": "75.000000",
+     "starts_at": "2027-02-18T21:44:51Z",
+     "status": "met",
+     "transactions_counted": 3,
+     "transactions_produced": 3
+    }
+   ],
+   "floor_ada": "180.000000",
+   "fraction": "1.000000",
+   "measurement_period": {
+    "after_concentration_discount_ada": "450.000000",
+    "complete": true,
+    "counted_fees_ada": "450.000000",
+    "daily_cap_removed_ada": {},
+    "eligible_fees_ada": "450.000000",
+    "external_wallets": 18,
+    "top_wallets": [
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:044a5f6e1dfd8e4a881006cb6b505d94783d07c588c943a7c661ab4a"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:1427f959a64dee79a13983e768fbbb9419e95fd3ab013842d07d53e8"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:1d8bb51a5f358df30479ecccff1244233ea16d1550654b5a55bce61b"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:59cbd0e424ea59f2d69bc548b2ace49884752187ecbc652c21729806"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:5ef033f568b14a9691499fe868a2b147cec0fcff3193cdb384b0fe93"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:7504e4d73eb6b85c2c23359e8239557f2d04e46a2f4ef54fe60f0f38"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:7ad08eb6c5b27c00ce4fee080d4bf8de00a6443bd60b5e449e15f3ad"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:88227591dffaaa70a191a50a38de15ca65e37129865bbfcc55f639a0"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:919ad79ab3cdf5d9c4d41afc3b1204127f36ee22cbb42c07119d42be"
+     },
+     {
+      "counted_ada": "25.000000",
+      "eligible_ada": "25.000000",
+      "share": "0.0556",
+      "wallet": "s:a58b48b1dbcc9f6a667b3388019746e0f776144eca93f42fe153fb3b"
+     }
+    ],
+    "transactions": 18,
+    "wallet_minimum": 18,
+    "wallet_minimum_met": true
+   },
+   "pace": {
+    "epochs_left": 0,
+    "last_full_epoch": 687,
+    "last_full_epoch_ada": "75.000000",
+    "needed_ada_per_epoch": null,
+    "on_track": true
+   },
+   "retention_period": {
+    "after_concentration_discount_ada": "432.000000",
+    "complete": true,
+    "counted_fees_ada": "432.000000",
+    "daily_cap_removed_ada": {},
+    "eligible_fees_ada": "432.000000",
+    "external_wallets": 20,
+    "top_wallets": [
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:5ef033f568b14a9691499fe868a2b147cec0fcff3193cdb384b0fe93"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:7ad08eb6c5b27c00ce4fee080d4bf8de00a6443bd60b5e449e15f3ad"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:b81bb2c5c9790711c4fe78fc9b05984076aba8aff15deda68b7f7ecd"
+     },
+     {
+      "counted_ada": "36.000000",
+      "eligible_ada": "36.000000",
+      "share": "0.0833",
+      "wallet": "s:f6f82c485a7c970fc1881f05c1db0eb336fbcb420aad7dc7b7f975f1"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:044a5f6e1dfd8e4a881006cb6b505d94783d07c588c943a7c661ab4a"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:1427f959a64dee79a13983e768fbbb9419e95fd3ab013842d07d53e8"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:1d8bb51a5f358df30479ecccff1244233ea16d1550654b5a55bce61b"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:31bc6159f1f9ed53243fdbbf30c4ea7b7130f3eb6769d5f1f8491a11"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:59cbd0e424ea59f2d69bc548b2ace49884752187ecbc652c21729806"
+     },
+     {
+      "counted_ada": "18.000000",
+      "eligible_ada": "18.000000",
+      "share": "0.0417",
+      "wallet": "s:7504e4d73eb6b85c2c23359e8239557f2d04e46a2f4ef54fe60f0f38"
+     }
+    ],
+    "transactions": 24,
+    "wallet_minimum": 18,
+    "wallet_minimum_met": true
+   },
+   "rhythm": {
+    "allowance": 1,
+    "epochs": [
+     {
+      "counted_ada": "75.000000",
+      "epoch": 682,
+      "floor_ada": "33.333333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "75.000000",
+      "epoch": 683,
+      "floor_ada": "33.333333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "75.000000",
+      "epoch": 684,
+      "floor_ada": "33.333333",
+      "status": "met"
+     },
+     {
+      "counted_ada": "75.000000",
+      "epoch": 685,
+      "floor_ada": "66.666667",
+      "status": "met"
+     },
+     {
+      "counted_ada": "75.000000",
+      "epoch": 686,
+      "floor_ada": "66.666667",
+      "status": "met"
+     },
+     {
+      "counted_ada": "75.000000",
+      "epoch": 687,
+      "floor_ada": "66.666667",
+      "status": "met"
+     }
+    ],
+    "factor": "1.000000",
+    "misses": [],
+    "misses_beyond_allowance": 0
+   },
+   "target_ada": "400.000000",
+   "target_reached": true,
+   "target_reached_epoch": 687
+  }
+ },
+ "kicker": {
+  "at_stake_ada": "10000.000000",
+  "eligible": true,
+  "payment_ada": "0.000000"
+ },
+ "manifest": {
+  "code_sha": "0000000000000000000000000000000000000000",
+  "enforce_attestation_verification": false,
+  "facts_sha256": "4a7f64526b4df736e17e33af5606c0db6ba57133ef7f445fdf9a506681a63750",
+  "params_sha256": "896bf939ad52406616b7b5e2ab999fae04ad95c223b9a2a588526e59fb46c46c",
+  "params_version": "example",
+  "project_sha256": "ebd525db0a2536ce9ed7750700b04c8ee98c3b9e290291a14712bbf636c2adbf",
+  "tip": {
+   "block_no": 11000000,
+   "hash": "97380187a878903ffe722b7bfd8d8ba92457ef77de0216cfe9261c72c2b87397",
+   "time": "2027-04-25T00:00:00Z"
+  },
+  "tool_version": "golden"
+ },
+ "meters": {
+  "cohort": {
+   "682": {
+    "new": 4,
+    "returning": 0
+   },
+   "683": {
+    "new": 4,
+    "returning": 0
+   },
+   "684": {
+    "new": 4,
+    "returning": 0
+   },
+   "685": {
+    "new": 4,
+    "returning": 0
+   },
+   "686": {
+    "new": 3,
+    "returning": 1
+   },
+   "687": {
+    "new": 1,
+    "returning": 3
+   }
+  },
+  "daily_chart_ada": {
+   "2027-01-25": "25.000000",
+   "2027-01-26": "25.000000",
+   "2027-01-27": "25.000000",
+   "2027-01-29": "12.000000",
+   "2027-01-30": "25.000000",
+   "2027-01-31": "25.000000",
+   "2027-02-01": "25.000000",
+   "2027-02-03": "12.000000",
+   "2027-02-04": "25.000000",
+   "2027-02-05": "25.000000",
+   "2027-02-06": "25.000000",
+   "2027-02-08": "12.000000",
+   "2027-02-09": "25.000000",
+   "2027-02-10": "25.000000",
+   "2027-02-11": "25.000000",
+   "2027-02-13": "12.000000",
+   "2027-02-14": "25.000000",
+   "2027-02-15": "25.000000",
+   "2027-02-16": "25.000000",
+   "2027-02-18": "12.000000",
+   "2027-02-19": "25.000000",
+   "2027-02-20": "25.000000",
+   "2027-02-21": "25.000000",
+   "2027-02-23": "12.000000"
+  },
+  "fee_bill_ada_by_epoch": {
+   "682": "87.000000",
+   "683": "87.000000",
+   "684": "87.000000",
+   "685": "87.000000",
+   "686": "87.000000",
+   "687": "87.000000"
+  },
+  "fee_weight": {
+   "median_fee_ada": "25.000000",
+   "median_lovelace_per_byte": "62500.00"
+  },
+  "match": {
+   "identifier_only": 48,
+   "tag_and_identifier": 0,
+   "tag_only": 0
+  },
+  "network_share": "0.00031533",
+  "team_funded_wallets": 0,
+  "transaction_count": {
+   "counted": 24,
+   "gross_tagged": 0
+  }
+ },
+ "name": "Twofold project",
+ "proposal_id": "00000000-0000-4000-8000-000000000003",
+ "rejections": {
+  "by_rule": {
+   "A6.3": 6
+  },
+  "transactions": [
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "414b7ed927344d4fab354fe2d178a6a455c46561bfe10a930fdffa9a548f2182"
+   },
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "5ea31c710e6d57c9f7dcb9f0c8447cd40af0634de9960c3917bbc4add6a16cc1"
+   },
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "73207b25ef2d5a0ed4df48e6de9e915fa785d4ca49d6ba09f8b7c84ca1b9b28c"
+   },
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "802c350b75e664b422279738d0d36884ce8e05875102b2d2854f565c86288d4b"
+   },
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "b875234c3bea3a45a53c81cfaad4202a176e9c042ff730a53be5f67075e8edfb"
+   },
+   {
+    "detail": "does not move the verified stablecoin",
+    "fee_ada": "12.000000",
+    "integration": "stablecoins",
+    "rule": "A6.3",
+    "tx": "cad3d0f29d2b4c933ccde9a535ef7f96ff4babb15cc6c0129ca407e313339dfd"
+   }
+  ]
+ },
+ "retention": {
+  "average_ada_per_epoch": "36.000000",
+  "counted_fees_ada": "432.000000",
+  "met": false,
+  "required_ada_per_epoch": "43.500000",
+  "wallet_minimums_met": true,
+  "window_pace_ada_per_epoch": "87.000000"
+ },
+ "schedule": {
+  "allowance": 1,
+  "delivery_epoch": 680,
+  "entry_epoch_ends": "2027-01-24T21:44:51Z",
+  "milestone_1_delivery": "2027-01-15T00:00:00Z",
+  "program_end": "2027-02-23T21:44:51Z",
+  "retention_end": "2027-04-24T21:44:51Z",
+  "retention_epochs": [
+   688,
+   699
+  ],
+  "window_epochs": [
+   682,
+   687
+  ],
+  "window_length": 6
+ },
+ "section_12_finding": false,
+ "slug": "twofold",
+ "status": "final"
+}

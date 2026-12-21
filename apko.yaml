@@ -1,0 +1,37 @@
+# Minimal, multi-arch, nonroot runtime image from the locally built apk (melange.yaml) and the Wolfi
+# base packages: Python, libsodium, CA certificates, time zones, no shell. Run through
+# `mise run image-local`, which runs apko from .image/, where melange wrote ./packages.
+contents:
+  repositories:
+    - https://packages.wolfi.dev/os
+    - "@local ./packages"
+  keyring:
+    - https://packages.wolfi.dev/os/wolfi-signing.rsa.pub
+    # the build's throwaway melange key is appended with --keyring-append, never committed
+  packages:
+    - wolfi-baselayout
+    - ca-certificates-bundle
+    - tzdata
+    - catalyst-tx-verifier@local
+
+entrypoint:
+  command: /usr/bin/catalyst-tx-verifier
+
+accounts:
+  groups:
+    - groupname: nonroot
+      gid: 65532
+  users:
+    - username: nonroot
+      uid: 65532
+      gid: 65532
+  run-as: 65532
+
+archs:
+  - amd64
+  - arm64
+
+annotations:
+  org.opencontainers.image.title: catalyst-tx-verifier
+  org.opencontainers.image.description: Counting tool of the Catalyst Pilot
+  org.opencontainers.image.source: https://github.com/cardano-foundation/catalyst-tx-verifier-private
