@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "release-type": "simple",
   "include-component-in-tag": false,
+  "bootstrap-sha": "fc5a39a8964446bfc4189b3da8c8504b18cf2b13f1b7e39c947aa55f36447da2",
   "packages": {
     ".": {
       "changelog-path": "CHANGELOG.md",
