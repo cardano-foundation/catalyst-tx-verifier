@@ -326,10 +326,8 @@ is an error. So is an unknown or misspelled field in `project.yaml`, a ruling or
 
 ## Image
 
-Built with melange and apko, without a Dockerfile. melange (`melange.yaml`) installs the tool and
-its locked dependencies (`uv.lock`, hashes checked) into a signed apk and writes the commit
-into the package as `COMMIT`; apko (`apko.yaml`) assembles that apk and the Wolfi base packages
-into a nonroot image with no shell. mise pins both tools.
+Built with melange and apko, without a Dockerfile: the tool and its locked dependencies (`uv.lock`)
+go into a signed apk on a Wolfi base, as a nonroot image with no shell. mise pins both tools.
 
 ```
 mise install                  # melange and apko, at the versions in mise.toml
@@ -337,18 +335,13 @@ mise run image-local          # build for this machine and load catalyst-tx-veri
 mise run image-test           # validate the examples inside it; check its commit is the one built
 ```
 
-The build needs Docker. It copies only the files git tracks, so `.env`, `.venv`, `artifacts/` and
-any untracked file never reach the image. A build from uncommitted changes is marked `-dirty`.
-Pass your files with `--params`, `--projects` and
-`--rulings`: the defaults point at the examples in a checkout, which the image doesn't have.
+The build needs Docker and copies only the files git tracks; a build from uncommitted changes is
+marked `-dirty`. Pass your files with `--params`, `--projects` and `--rulings`: the defaults point
+at the examples in a checkout, which the image doesn't have.
 
-Releases. Release Please keeps a release PR open on main, built from the conventional commit
-titles (`feat:` a minor version, `fix:` a patch). Merging it sets the version in
-`pyproject.toml`, `uv.lock` and `__init__.py` (the `tool_version` in every manifest), tags
-`vX.Y.Z`, and runs the Publish workflow. That builds the image with the same mise tasks, refuses
-one built from uncommitted files or whose version isn't the tag, and pushes
-`ghcr.io/cardano-foundation/catalyst-tx-verifier:X.Y.Z`. There is no `latest` tag. To retry a
-failed publish, run Publish by hand from the release tag.
+Merging the Release Please PR on main tags `vX.Y.Z` and runs the Publish workflow. It builds the
+image with the same mise tasks, refuses a dirty build or one whose version isn't the tag, and
+pushes `ghcr.io/cardano-foundation/catalyst-tx-verifier:X.Y.Z`. There is no `latest` tag.
 
 ## Development
 
