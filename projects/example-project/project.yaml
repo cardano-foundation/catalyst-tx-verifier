@@ -1,0 +1,62 @@
+# Example project declaration: what the counting tool reads for one project. Copy it to
+# projects/<slug>/project.yaml in your registry and pass the folder with --projects. Folders starting
+# with "_" are not loaded. The tool's tests use this file.
+slug: example-project
+name: "Example project: pay with stablecoins at local QR codes"
+
+catalyst:
+  proposal_id: "00000000-0000-4000-8000-000000000001"   # the proposal on the submission platform
+
+award_ada: 140000
+award_scale: 1.6733            # sqrt(award / 50000), Standard §3.1
+
+# One entry per declared area of interest. Floors and wallet minimums are those of the Standard
+# (§3.1, §3.3, §6.1) at the full award: the tool checks them on load.
+integrations:
+  - category: stablecoins
+    label: "Stablecoins"
+    fee_target_ada: 960      # declared at submission, final
+    expected_txs: 3100          # declared, context only
+    program_floor_ada: 301
+    wallet_minimum: 31
+    band: ambitious                   # where the target sits in the §3.3 guidance ranges at this award
+    target_over_floor: 3.19
+  - category: cip170
+    label: "On-chain identity (CIP-0170)"
+    fee_target_ada: 310      # declared at submission, final
+    expected_txs: 1000          # declared, context only
+    program_floor_ada: 84
+    wallet_minimum: 9
+    band: ambitious                   # where the target sits in the §3.3 guidance ranges at this award
+    target_over_floor: 3.69
+combined_fee_target_ada: 1270
+combined_floor_ada: 385
+
+milestones:
+  m1_deadline: "2027-01-15"     # program deadline
+  m1_delivery: null             # date Milestone 1 was accepted; the entry epoch starts here
+  program_end: "2027-02-23"     # end of epoch 687, 21:44:51 UTC; same for every project
+  entry_epoch: null
+  window_start_epoch: null
+  window_end_epoch: 687         # last floored epoch, ends at program_end
+  window_epochs: null           # 687 - window_start_epoch + 1, >= 6
+  kicker_epochs: [688, 699]     # 12 epochs after window close (§10.1)
+
+# Declared footprint (Standard §4.1): what gets counted. Declared at Milestone 1. Additions are dated;
+# nothing is ever removed. Kinds: script_hash | mint_policy | asset_policy | address |
+# attestation_identifier (CIP-0170) | message_tag
+footprint: []
+#  - integration: stablecoins
+#    kind: script_hash
+#    value: ""
+#    declared_at: null
+#    note: null
+
+# Own wallets (Standard §4.1, §5.2): team wallets and wallets funding operations. Never count.
+own_wallets:
+  - kind: stake_key               # stake_key | payment_cred
+    value: "stake1uyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zyg3zygppv7wd"
+    note: "Proposer key: an own wallet by default"
+
+# Exceptions to the Standard that apply to this project, by id
+exceptions: []

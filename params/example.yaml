@@ -1,0 +1,126 @@
+# Example parameter set, with the values of the Catalyst Pilot 2026 cohort. Copy it for your program
+# and pass it with --params; the tool's tests use this file.
+# It holds every [bracketed] value of the Proof of Adoption Standard (Part II) and every number of
+# its Additional Guidelines. Frozen before the first window opens (§13.2): changes are a new file for a
+# future cohort, never an edit.
+# Ratios are quoted strings so they are read as exact fractions.
+version: "example"
+network: mainnet
+
+# §2.1 The three payments
+payments:
+  build: "0.40"
+  adoption: "0.40"
+  kicker: "0.20"
+
+# §3.1 floors and §3.3 guidance ranges, stated at the reference award; both scale with
+# sqrt(award / reference_award_ada). Floors are rounded to the ADA (the published table).
+reference_award_ada: 50000
+categories:
+  oracles:
+    label: "Oracles"
+    base_floor_ada: 150
+    credible: [250, 500]
+    ambitious: [500, 850]
+    aggressive_above: 1100
+  stablecoins:
+    label: "Stablecoins"
+    base_floor_ada: 180
+    credible: [300, 550]
+    ambitious: [550, 1000]
+    aggressive_above: 1400
+  cip113:
+    label: "Programmable tokens (CIP-0113)"
+    base_floor_ada: 100
+    credible: [180, 320]
+    ambitious: [320, 600]
+    aggressive_above: 900
+  cip170:
+    label: "On-chain identity (CIP-0170)"
+    base_floor_ada: 50
+    credible: [80, 160]
+    ambitious: [160, 300]
+    aggressive_above: 450
+
+# §6.1 one external wallet per [10] ADA of floor, rounded up
+wallet_minimum:
+  floor_ada_per_wallet: 10
+
+# §6.2 fees from one wallet beyond [35%] of the period total count at [half] (A5.2: per
+# integration, on the total after eligibility and wallet grouping, before any discount).
+# The discount is spread proportionally: every fee of the wallet is scaled by the same factor.
+# The daily cap is spread the same way over the day's fees.
+concentration:
+  threshold: "0.35"
+  factor: "0.5"
+
+# §6.3 no UTC day contributes more than [20%] of the period total
+daily_cap:
+  share: "0.20"
+
+# §7 rhythm
+rhythm:
+  min_window_epochs: 6            # §1.1, §7.1
+  gentle_floor_factor: "0.5"      # §7.3 first half of the window: half the pace
+  allowance: 1                    # §7.1
+  earned_epochs_per_extra_miss: 3 # §7.3
+  max_allowance: 2                # §7.3
+  haircut: "0.15"                 # §7.2
+
+# §9.5, §10.1 retention (kicker and bonus tail)
+retention:
+  epochs: 12
+  pace_share: "0.5"
+  pace_bound_divisor: 6
+
+# §9 bonus
+bonus:
+  pool_ada: 400000
+  max_share_of_grant: "0.5"
+  paid_at_ranking: "0.6"
+  funded_cohort_size: 7           # §9.3 funded cohort size: 7 gives 2 winners
+  winners:                        # §9.3 [min cohort, max cohort, winners]
+    - [1, 5, 1]
+    - [6, 9, 2]
+    - [10, 12, 3]
+    - [13, null, 4]
+
+# §11.1.8 network denominator, §11.2 / §10.2 publication, §11.4 review release
+network_denominator:
+  days: 30
+  context_days: [90, 365]
+publication:
+  epochs: 2
+  review_release_days: 30
+
+# §4.1 registered message tag: a CIP-20 message (label 674) whose `msg` list contains, as one
+# whole element, the program prefix followed by the project id, e.g.
+#   {"674": {"msg": ["catalyst-pilot-2026:example-project"]}}
+# Matched exactly; never a substring.
+message_tag:
+  label: 674
+  prefix: "catalyst-pilot-2026:"
+
+# A4.5: min-ADA travelling with a footprint token, per output
+funding:
+  token_min_ada_cap: "3.5"
+
+# §5.3 identity. Checking an attestation's signature needs the signer's KERI key event log, which
+# is not on chain. false: an ATTEST / ATTEST_TX record that passes the on-chain checks counts
+# and the result is provisional. true: it counts only when the attestation
+# and the AUTH_BEGIN behind it also have a positive verdict in the attestation-verdicts file.
+identity:
+  enforce_attestation_verification: false
+  metadata_label: 170
+  authority_from: "2026-10-01"    # authority records before Milestone 1 delivery are read from here
+
+# A1 program dates
+program:
+  m1_deadline: "2027-01-15"
+  end_epoch: 687                  # program end = end of epoch 687, 2027-02-23 21:44:51 UTC
+
+# Mainnet epoch arithmetic (five-day epochs since the Shelley start)
+epochs:
+  anchor_epoch: 208
+  anchor_start: "2020-07-29T21:44:51Z"
+  length_seconds: 432000

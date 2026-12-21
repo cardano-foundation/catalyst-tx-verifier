@@ -1,0 +1,51 @@
+# Builds the catalyst-tx-verifier apk: the tool and its locked dependencies installed into the
+# system Python (/usr), plus the COMMIT stamp the manifests read when there is no git. apko.yaml
+# then assembles it into the runtime image. There is no Dockerfile. Run through `mise run image-local`,
+# which copies only the tracked files (no .venv, no .env) and passes the commit in --vars-file.
+package:
+  name: catalyst-tx-verifier
+  version: "0.0.0"  # a fixed local coordinate: the release version is the image tag
+  epoch: 0
+  description: Counting tool of the Catalyst Pilot
+  dependencies:
+    runtime:
+      - python-3.12
+      - libsodium  # loaded at run time by keri's pysodium
+
+environment:
+  contents:
+    repositories:
+      - https://packages.wolfi.dev/os
+    keyring:
+      - https://packages.wolfi.dev/os/wolfi-signing.rsa.pub
+    packages:
+      - busybox
+      - python-3.12
+      - py3.12-pip
+      # the build backend and its dependencies, from Wolfi's signed packages, not PyPI
+      - py3.12-hatchling
+      - py3.12-packaging
+      - py3.12-pathspec
+      - py3.12-pluggy
+      - py3.12-trove-classifiers
+      - uv
+  environment:
+    PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    PIP_ROOT_USER_ACTION: ignore
+
+vars:
+  commit: "none"  # overridden by --vars-file
+
+pipeline:
+  - name: Install the locked dependencies, then the tool
+    runs: |
+      # --ignore-installed: install into destdir only, never touch (uninstall) the build's own Python packages
+      uv export --frozen --no-dev --extra dbsync --no-emit-project --format requirements-txt -o requirements.txt
+      python3.12 -m pip install --no-deps --require-hashes --ignore-installed --root "${{targets.destdir}}" --prefix /usr -r requirements.txt
+      python3.12 -m pip install --no-deps --no-index --no-build-isolation --ignore-installed --root "${{targets.destdir}}" --prefix /usr .
+  - name: Stamp the commit
+    runs: |
+      echo "${{vars.commit}}" | grep -qE '^[0-9a-f]{40}([0-9a-f]{24})?(-dirty)?$' || { echo "vars.commit is not a commit: ${{vars.commit}}"; exit 1; }
+      found=$(find "${{targets.destdir}}" -path '*/catalyst_tx_verifier/cli.py')
+      [ -n "$found" ] && [ "$(printf '%s\n' "$found" | wc -l)" -eq 1 ] || { echo "expected one installed copy of the tool"; exit 1; }
+      echo "${{vars.commit}}" > "$(dirname "$found")/COMMIT"

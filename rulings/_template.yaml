@@ -1,0 +1,29 @@
+# Template. Files starting with "_" are never loaded. Copy to <slug>.yaml.
+# Confirmed review outcomes only (§11.3, §11.4): the tool applies them, it never decides them.
+slug: example-project
+
+# §11.4 the published findings behind this file; the leaderboard links them
+findings: []
+#  - "https://..."
+
+# §11.3 exposed activity is uncounted
+excluded_wallets: []
+#  - kind: stake_key            # stake_key | payment_cred
+#    value: "stake1..."
+excluded_txs: []
+#  - "<transaction hash>"
+
+# A7.2: periods in which a reward for transacting was live on the footprint
+excluded_intervals: []
+#  - from: "2027-02-01T00:00:00Z"
+#    to: "2027-02-04T00:00:00Z"
+#    integration: stablecoins   # omit for every integration
+
+# §6.2 / A5.1: wallets confirmed to share a funding source count as one wallet
+wallet_groups: []
+#  - name: "confirmed-cluster-1"
+#    members:
+#      - { kind: stake_key, value: "stake1..." }
+
+integrity_finding: false        # §9.1 disqualifies from the bonus
+section_12_finding: false       # §12.1 forfeits every payment not yet made

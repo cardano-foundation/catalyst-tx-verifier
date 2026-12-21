@@ -1,0 +1,46 @@
+# Image build tools, pinned. The tool itself is developed with uv (`uv sync`).
+[tools]
+"aqua:chainguard-dev/melange" = "0.54.0"
+"aqua:chainguard-dev/apko" = "1.2.19"
+
+[tasks.image-local]
+shell = "bash -c"
+description = "Build the image for the host arch and load it into Docker as catalyst-tx-verifier:dev"
+run = '''
+set -euo pipefail
+arch="$(uname -m | sed 's/x86_64/amd64/; s/aarch64/arm64/')"
+build_date="$(git show -s --format=%cI HEAD)"
+commit="$(git rev-parse HEAD)"
+[ -z "$(git status --porcelain --untracked-files=no)" ] || commit="$commit-dirty"  # tracked files differ from the commit
+rm -rf .image/source .image/packages .image/image.tar .image/melange.rsa .image/melange.rsa.pub
+mkdir -p .image/source
+# tracked files only, as they are in the working tree: nothing untracked or ignored (.venv, .env,
+# artifacts/, a stray file) reaches the image. `git add` a new file to build it in.
+git ls-files -z --cached | while IFS= read -r -d '' f; do
+  [ -e "$f" ] && cp --parents "$f" .image/source/
+done
+printf 'commit: "%s"\n' "$commit" > .image/vars.yaml
+melange keygen .image/melange.rsa
+melange build melange.yaml --arch "$arch" --signing-key .image/melange.rsa --runner docker \
+  --source-dir .image/source --out-dir .image/packages --vars-file .image/vars.yaml
+apko -C .image build ../apko.yaml catalyst-tx-verifier:dev image.tar --arch "$arch" \
+  --keyring-append ./melange.rsa.pub --build-date "$build_date" \
+  --annotations "org.opencontainers.image.revision:${commit}"
+docker load < .image/image.tar
+docker tag "catalyst-tx-verifier:dev-$arch" catalyst-tx-verifier:dev
+echo "loaded catalyst-tx-verifier:dev ($arch, $commit)"
+'''
+
+[tasks.image-test]
+shell = "bash -c"
+description = "Smoke-test catalyst-tx-verifier:dev: validate the examples, and check its manifests name the built commit"
+run = '''
+set -euo pipefail
+docker run --rm -v "$PWD:/in:ro" catalyst-tx-verifier:dev \
+  --params /in/params/example.yaml --projects /in/projects --rulings /in/rulings validate
+want="$(sed -n 's/^commit: "\(.*\)"$/\1/p' .image/vars.yaml)"
+got="$(docker run --rm --entrypoint /usr/bin/python3.12 catalyst-tx-verifier:dev \
+  -c 'from catalyst_tx_verifier import cli; print(cli._code_sha())')"
+[ "$got" = "$want" ] || { echo "code_sha is $got, expected $want"; exit 1; }
+echo "code_sha $got: OK"
+'''
