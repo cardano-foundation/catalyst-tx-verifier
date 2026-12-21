@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.2](https://github.com/cardano-foundation/catalyst-tx-verifier/compare/v2.2.1...v2.2.2) (2026-12-21)
+
+
+### Documentation
+
+* shorten the Image section of the README ([af71ada](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/af71adaf364c2db587a4ff3d7f70b897565bfc4c307403d0b102a2ca9fcf55d3))
+* shorten the Image section of the README ([859cf78](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/859cf785d2daffaa30cb785843ffdf95c193dd28650bcf4b164afdc27f1ede3a))
+
 ## 2.2.1
 
 The counting tool steps into the open.
