@@ -1,6 +1,6 @@
 [project]
 name = "catalyst-tx-verifier"
-version = "2.2.3"
+version = "2.3.0"
 description = "Counting tool of the Catalyst Pilot: applies the Proof of Adoption & Standard and its additional guidelines to public chain data."
 readme = "README.md"
 license = "MIT"
