@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.3.0](https://github.com/cardano-foundation/catalyst-tx-verifier/compare/v2.2.3...v2.3.0) (2026-12-23)
+
+
+### Features
+
+* accept plain http for a Kubernetes service in the same cluster ([f2a2fa8](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/f2a2fa837ef677ed27a4c006a305f14d8eb567d6))
+* accept plain http for a Kubernetes service in the same cluster ([2487f5e](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/2487f5e3917a06d7c08483d618ea8556fa9cc412))
+
+
+### Bug Fixes
+
+* publish only a release's own commit, and only over a tag GHCR says is missing ([592b502](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/592b502f98a79dfbb84924dec653ac7001702fe3))
+
 ## [2.2.3](https://github.com/cardano-foundation/catalyst-tx-verifier/compare/v2.2.2...v2.2.3) (2026-12-21)
 
 
