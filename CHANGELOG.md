@@ -5,24 +5,24 @@
 
 ### Bug Fixes
 
-* check out with actions/checkout v7.0.1 in the publish workflow ([4fa1007](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/4fa100725e85137c03b40cee71ce60e3ec5c9c2d79a1ab65ce67543f36d71303))
-* check out with actions/checkout v7.0.1 in the publish workflow ([e32392f](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/e32392ffb6b913afca8278c2b2591e9accb3c1c8271080014070e29397ac6a56))
-* label the image with the public repository as its source ([8af1935](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/8af1935a061f093f356863c085fd7e6b8d477db6d922bf1b10248c6d49cfc2f4))
-* label the image with the public repository as its source ([d9ef2af](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/d9ef2af7c7de192f8ef6600628055264b1ba49a7b8ed240a2dd6f137e44afe2b))
+* check out with actions/checkout v7.0.1 in the publish workflow ([f0f8f59](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/f0f8f59e2e245aae2170844365d0eee7fd417ef7))
+* check out with actions/checkout v7.0.1 in the publish workflow ([ccb7926](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/ccb7926cbb5330ad0c4d66e032a3ded95ec838a9))
+* label the image with the public repository as its source ([a93f24f](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/a93f24fd8695d92a416ed61bde470ddf214cc8b3))
+* label the image with the public repository as its source ([ba820ac](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/ba820acb8352ecc831352b301cfa627231cf31d0))
 
 
 ### Documentation
 
-* clone the public repository in the install steps ([78d8685](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/78d86858ecbd36b7d2542b178d2b9e94fd66c20568fab6e44a132045398d687f))
-* clone the public repository in the install steps ([cf428c0](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/cf428c0cf6ac71213b8f31c6db61c9fc804e199000708b79f074a18bab3661f3))
+* clone the public repository in the install steps ([8036f53](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/8036f53d2473004d801a5bac0825b9dadf6546c3))
+* clone the public repository in the install steps ([43bac10](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/43bac102fee98e9b9761b980ca63bd22f2da0bc7))
 
 ## [2.2.2](https://github.com/cardano-foundation/catalyst-tx-verifier/compare/v2.2.1...v2.2.2) (2026-12-21)
 
 
 ### Documentation
 
-* shorten the Image section of the README ([af71ada](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/af71adaf364c2db587a4ff3d7f70b897565bfc4c307403d0b102a2ca9fcf55d3))
-* shorten the Image section of the README ([859cf78](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/859cf785d2daffaa30cb785843ffdf95c193dd28650bcf4b164afdc27f1ede3a))
+* shorten the Image section of the README ([451bf2d](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/451bf2dbc3281fdee211acc9d95311e6f948ede6))
+* shorten the Image section of the README ([38fea6d](https://github.com/cardano-foundation/catalyst-tx-verifier/commit/38fea6d88975d394ad29e3a67d0d0b002f8c0a4b))
 
 ## 2.2.1
 
