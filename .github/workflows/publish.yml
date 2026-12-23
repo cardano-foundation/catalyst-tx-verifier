@@ -26,6 +26,21 @@ jobs:
       contents: read
       packages: write
     steps:
+      - name: Check where this run came from
+        env:
+          VERSION: ${{ inputs.version }}
+          EVENT: ${{ github.event_name }}
+          REF: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          # A tag that went out is never overwritten, so only the release's own commit may claim it:
+          # a manual run publishes the tag it was started from, a call comes from release.yml on main.
+          if [ "$EVENT" = workflow_dispatch ]; then
+            [ "$REF" = "refs/tags/v${VERSION}" ] || { echo "::error::run Publish from the tag v${VERSION}, not ${REF}" >&2; exit 1; }
+          else
+            [ "$REF" = refs/heads/main ] || { echo "::error::Publish is called on main, not ${REF}" >&2; exit 1; }
+          fi
+
       - name: Validate the version tag
         env:
           VERSION: ${{ inputs.version }}
@@ -78,8 +93,23 @@ jobs:
           set -euo pipefail
           # One immutable tag, no `latest`: the deployment pins versions.
           target="ghcr.io/${GHCR_OWNER}/catalyst-tx-verifier:${VERSION}"
-          # A tag that went out keeps its digest: a retry after a successful push changes nothing.
-          if docker manifest inspect "$target" >/dev/null 2>&1; then
+          # Only the registry saying the tag is missing lets the push go ahead. An error of any other kind
+          # (network, login, registry down) could be hiding a tag that went out, and pushing over it
+          # would change its digest.
+          if out="$(docker manifest inspect "$target" 2>&1)"; then
+            published=yes
+          elif printf '%s' "$out" | grep -qiE 'manifest unknown|no such manifest|name unknown'; then
+            published=no
+          else
+            echo "::error::cannot tell whether $target is on GHCR: $out" >&2
+            exit 1
+          fi
+          # A tag that went out keeps its digest: a retry after a successful push changes nothing, as
+          # long as the image there is this release's, so it must name the commit this run built.
+          if [ "$published" = yes ]; then
+            want="$(sed -n 's/^commit: "\(.*\)"$/\1/p' .image/vars.yaml)"
+            got="$(docker run --rm --entrypoint /usr/bin/python3.12 "$target" -c 'from catalyst_tx_verifier import cli; print(cli._code_sha())')"
+            [ "$got" = "$want" ] || { echo "::error::$target is on GHCR but was built from $got, not $want" >&2; exit 1; }
             echo "::notice::$target is already on GHCR; not pushed again"
             echo "- \`catalyst-tx-verifier\` → \`${target}\` was already published; not pushed again" >> "$GITHUB_STEP_SUMMARY"
             exit 0
