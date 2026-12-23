@@ -154,6 +154,9 @@ def test_publish_needs_its_settings_and_a_file_that_fits(stub, tmp_path, monkeyp
         "file:///etc/passwd",
         "http://example.org",
         "http://localhost.example.org",
+        "http://api.platform.svc.cluster.local.example.org",
+        "http://api.platform.svc.cluster.local@example.org",
+        "http://svc.cluster.local",
     ):  # the token, in the clear
         monkeypatch.setenv("PHOENIX_URL", url)
         assert cli.main(["cohort", "--out", str(tmp_path / "c.json")]) == 1
@@ -162,6 +165,12 @@ def test_publish_needs_its_settings_and_a_file_that_fits(stub, tmp_path, monkeyp
         assert cli.main(["publish", "--file", str(tmp_path / "small.json")]) == 1
         assert capsys.readouterr().err.count("set PHOENIX_URL to an https address") == 2
     assert seen == []
+
+
+def test_plain_http_is_for_a_service_in_the_same_cluster(monkeypatch):
+    monkeypatch.setenv("PHOENIX_CAMPAIGN_ID", "c1")
+    monkeypatch.setenv("PHOENIX_URL", "http://api.platform.svc.cluster.local:8080")
+    assert phoenix._base()[1] == "http://api.platform.svc.cluster.local:8080/v1"
 
 
 def test_a_cohort_that_cannot_be_followed_is_refused(stub, monkeypatch):
