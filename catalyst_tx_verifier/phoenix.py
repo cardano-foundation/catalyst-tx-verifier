@@ -69,11 +69,14 @@ def parse_cohort(blob: bytes, where) -> list[Funded]:
 
 def _base() -> tuple[PhoenixSettings, str, str]:
     """-> (the settings, the API root, the campaign id as a path segment). https only, so the token
-    never travels in the clear; plain http is for a server on this machine."""
+    never travels in the clear outside: plain http is for a server on this machine, or a Kubernetes
+    service in the same cluster."""
     s = PhoenixSettings()
     url = urllib.parse.urlsplit(s.url)
-    if not (url.scheme == "https" or (url.scheme == "http" and url.hostname in ("localhost", "127.0.0.1"))):
-        raise ConfigError("set PHOENIX_URL to an https address")
+    host = url.hostname or ""
+    inside = host in ("localhost", "127.0.0.1") or host.endswith(".svc.cluster.local")
+    if not (url.scheme == "https" or (url.scheme == "http" and inside)):
+        raise ConfigError("set PHOENIX_URL to an https address (http only for a *.svc.cluster.local service)")
     if not s.campaign_id:
         raise ConfigError("set PHOENIX_CAMPAIGN_ID")
     return s, s.url.rstrip("/") + "/v1", urllib.parse.quote(s.campaign_id, safe="")
