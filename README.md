@@ -54,8 +54,8 @@ need them.
 ## Install
 
 ```bash
-git clone https://github.com/cardano-foundation/catalyst-tx-verifier-private.git
-cd catalyst-tx-verifier-private
+git clone https://github.com/cardano-foundation/catalyst-tx-verifier.git
+cd catalyst-tx-verifier
 uv sync --extra dbsync
 cp .env.example .env
 ```
